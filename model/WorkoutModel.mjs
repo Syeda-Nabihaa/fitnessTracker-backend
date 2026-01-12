@@ -9,7 +9,7 @@ const exerciseSchema = new mongoose.Schema({
 })
 
 const workoutScheme = new mongoose.Schema({
-    userId: { type: mongoose.Schema.Types.ObjectId, ref: "user", required: true },
+    userId: { type: mongoose.Schema.Types.ObjectId, ref: "user" },
     date: { type: String, required: true },
     category: { type: String, required: true },
     exercises: [exerciseSchema]

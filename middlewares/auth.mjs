@@ -7,6 +7,8 @@ export const auth = (req, res, next) => {
             token = token.split(" ")[1];
             let user = jwt.verify(token, process.env.JWT_SECRET)
             req.user = user
+            console.log("JWT USER =>", req.user);
+
             next();
 
         } else {
